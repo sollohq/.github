@@ -18,3 +18,9 @@ Sollo is building a payments API that lets developers charge and pay out through
 ### Status
 
 Sollo is in early development.
+
+---
+
+<p align="center">
+  <sub><em>Sollo, by developer for developer.</em></sub>
+</p>
